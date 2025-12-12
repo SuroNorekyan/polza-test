@@ -1,0 +1,4 @@
+Hello 👋  
+This is a test message sent from a Python script.
+
+If you see this in Telegram, Task 2 works ✅

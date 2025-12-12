@@ -1,0 +1,144 @@
+You are a software engineer working on a technical test assignment for an outreach automation agency.
+
+This assignment consists of THREE tasks. For now, you MUST implement ONLY Task 1.
+Tasks 2 and 3 are provided for context and WILL be implemented later, so keep extensibility and clarity in mind.
+
+IMPORTANT:
+- Do NOT overengineer
+- Do NOT add unnecessary abstractions
+- Focus on correctness, clarity, and working code
+- This is NOT a production system, but it MUST behave correctly as described
+- Code must be simple, readable, and runnable immediately
+
+========================================
+GENERAL SUBMISSION REQUIREMENTS
+========================================
+
+- All deliverables must be simple and easy to run
+- No UI required
+- No framework required
+- Python version: 3.9+
+- Output must clearly show results for each input
+- Everything should be runnable from the command line
+
+========================================
+TASK OVERVIEW (FOR CONTEXT)
+========================================
+
+TASK 1 — Email Domain Validation (IMPLEMENT NOW)
+TASK 2 — Telegram Mini Integration (DO NOT IMPLEMENT YET)
+TASK 3 — Architecture Proposal (DO NOT IMPLEMENT YET)
+
+========================================
+TASK 1 — EMAIL DOMAIN VALIDATION (IMPLEMENT THIS NOW)
+========================================
+
+Goal:
+Write a SIMPLE Python script that validates email domains by checking DNS MX records.
+
+Functional requirements:
+1. The script must accept a LIST OF EMAIL ADDRESSES
+   - The input should be provided via a text file (e.g. emails.txt)
+   - One email per line
+   - The script should receive the file path as a command-line argument
+
+2. For EACH email address:
+   - Extract the domain part (everything after "@")
+   - Check whether the domain exists
+   - Check whether the domain has valid MX records
+
+3. For each email, output ONE of the following statuses (exact meaning must be preserved):
+
+   - "domain is valid"
+     → The domain exists AND has valid MX records
+
+   - "domain does not exist"
+     → The domain itself does not exist (NXDOMAIN)
+
+   - "MX records are missing or invalid"
+     → The domain exists, but has no MX records or they cannot be resolved properly
+
+4. The output should clearly associate each email with its status
+   Example:
+   test@gmail.com -> domain is valid
+   bad@nosuchdomain.zzz -> domain does not exist
+
+Technical constraints:
+- Use Python
+- A SINGLE .py file
+- You MAY use external libraries if necessary (e.g. dnspython)
+- Handle errors gracefully
+- Invalid email formats can be skipped or reported, but do NOT crash the script
+
+========================================
+TASK 2 — TELEGRAM MINI INTEGRATION (CONTEXT ONLY)
+========================================
+
+(This task is NOT to be implemented now)
+
+Goal:
+Create a small script or n8n flow that:
+- Reads text from a .txt file
+- Sends that text to a private Telegram chat via a Telegram bot
+
+Notes:
+- No UI
+- Code does not need to be beautiful
+- It just needs to work
+
+========================================
+TASK 3 — ARCHITECTURE TASK (CONTEXT ONLY)
+========================================
+
+(This task is NOT to be implemented now)
+
+Goal:
+Propose an architecture that can handle outreach email infrastructure for ~1200 email accounts.
+
+The architecture description must include:
+- Overall system design
+- Services and tools used
+- Email rotation strategy
+- Monitoring and health checks
+- Load distribution
+- Risks and mitigation strategies
+- Approximate cost estimation
+
+Length:
+- 0.5 to 1 page of text
+
+========================================
+WHAT YOU MUST GENERATE NOW
+========================================
+
+1. A SINGLE Python file that implements TASK 1 exactly as described
+   - Example filename: email_domain_check.py
+
+2. A README.md file that explains:
+   - What the script does
+   - How it works (high-level)
+   - Requirements
+   - How to run it (with examples)
+   - Input format
+   - Output format
+
+IMPORTANT README NOTES:
+- README should ONLY document TASK 1 for now
+- Write clearly and concisely
+- Assume the reader is technical but busy
+
+========================================
+QUALITY BAR
+========================================
+
+- The script MUST work correctly
+- DNS edge cases must be handled
+- Output must match the required statuses semantically
+- Keep everything minimal and practical
+
+DO NOT:
+- Implement Task 2 or Task 3 yet
+- Add unnecessary features
+- Create multiple files for Task 1
+
+Focus ONLY on Task 1 implementation and its README.

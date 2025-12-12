@@ -1,0 +1,20 @@
+# Valid domains with MX
+test@gmail.com
+info@yahoo.com
+
+# Domain exists but MX missing or invalid
+admin@localhost
+
+# Non-existent domain
+ghost@thisdomaindoesnotexist123456789.com
+
+# Invalid formats
+not-an-email
+missingatsign.com
+@nodomain
+user@
+user@ domain.com
+
+# Edge cases
+UPPERCASE@GMAIL.COM
+trailingdot@example.com.
